@@ -43,6 +43,7 @@ For a strong answer, the candidate should:
    - Returning a book updates state consistently (no ghost loans).
 
 1. **Explain their thinking briefly**
+
    - Can articulate _why_ they chose their data structures and how the flow “add → borrow → return →
      query status” works end-to-end.
 

@@ -11,7 +11,7 @@ repeatedly in the terminal.
 
 Each line follows this pattern:
 
-```hostname:port:database:username:password```
+`hostname:port:database:username:password`
 
 Example:
 

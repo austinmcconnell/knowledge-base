@@ -39,6 +39,7 @@
   - `:Helptags`: Help tags
 
 - [Grepper](https://github.com/mhinz/vim-grepper)
+
   - `;f`: Search in git files
   - `;F`: Search with ag
   - `;*`: Search word under cursor

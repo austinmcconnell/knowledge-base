@@ -8,7 +8,7 @@ is returned, it should be automatically assigned to the next user in the queue.
 
 Your task:
 
-  1. Update your data structures to support reservations (e.g., queues per ISBN).   2. Add the API
+1\. Update your data structures to support reservations (e.g., queues per ISBN).   2. Add the API
 methods needed to:        - Place a reservation        - View a user’s reservations        - Handle
 the “copy returned → reservation fulfillment” flow
 
@@ -37,6 +37,7 @@ For a strong answer to this follow-up, the candidate should:
    - Returned copies go to the **queue first**, not to general availability.
 
 1. **Explain the flow**
+
    - Can verbally walk through:
      - “All copies are checked out → user reserves → another user returns a copy → reservation is
        fulfilled and state updates.”

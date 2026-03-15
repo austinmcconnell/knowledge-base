@@ -46,8 +46,8 @@ databases). Introduce key vocabulary and frame the high-level trade-offs.
 
 ## Principles / Architectural Guidelines
 
-- **Principle 1 — [Name]:** Short explanation of the rule or guideline.
-- **Principle 2 — [Name]:** Another guiding principle.
+- **Principle 1 — {Name}:** Short explanation of the rule or guideline.
+- **Principle 2 — {Name}:** Another guiding principle.
 - **Trade-offs:** Explicitly state where principles may conflict (e.g., performance vs.
   consistency).
 
@@ -55,13 +55,13 @@ databases). Introduce key vocabulary and frame the high-level trade-offs.
 
 ## Design Patterns
 
-### Pattern A — [Name]
+### Pattern A — {Name}
 
 - Explanation of the pattern and when to use it.
 - Diagram or conceptual illustration (if useful).
 - Example code/config snippet.
 
-### Pattern B — [Name]
+### Pattern B — {Name}
 
 - Explanation, trade-offs, snippet.
 
@@ -69,8 +69,8 @@ databases). Introduce key vocabulary and frame the high-level trade-offs.
 
 ## Anti-Patterns
 
-1. **Anti-pattern 1 — [Name]:** Description of the common mistake and its failure mode.
-1. **Anti-pattern 2 — [Name]:** Same format.
+1. **Anti-pattern 1 — {Name}:** Description of the common mistake and its failure mode.
+1. **Anti-pattern 2 — {Name}:** Same format.
 
 ---
 
