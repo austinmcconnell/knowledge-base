@@ -1,0 +1,30 @@
+---
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+      - id: end-of-file-fixer
+        exclude: .obsidian
+      - id: trailing-whitespace
+  # TODO: upgrade to mdformat 1.0.0 when mdformat-obsidian 0.2.0 is released to PyPI
+  # See: https://github.com/KyleKing/mdformat-obsidian (v0.2.0 on main, not yet published)
+  - repo: https://github.com/hukkin/mdformat
+    rev: 0.7.21
+    hooks:
+      - id: mdformat
+        exclude: .obsidian
+        additional_dependencies:
+          - mdformat-obsidian
+          - mdformat-wikilink
+          - mdformat-frontmatter
+          - mdformat-simple-breaks
+          - mdformat-gfm
+  - repo: https://github.com/igorshubovych/markdownlint-cli
+    rev: v0.48.0
+    hooks:
+      - id: markdownlint
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.2
+    hooks:
+      - id: codespell

@@ -1,0 +1,14 @@
+# Obsidian-compatible markdownlint configuration
+
+# Disable line length - Obsidian wraps visually
+MD013: false
+
+# Allow duplicate headings in different sections
+MD024:
+  siblings_only: true
+
+# Allow inline HTML (used in templates for HTML comments)
+MD033: false
+
+# Don't require first line to be a heading (Waypoint plugin uses %% comments)
+MD041: false
